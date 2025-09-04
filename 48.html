@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <ul id="ul"></ul>
+    <input type="text" id="inp">
+    <button onclick="adiciona()">Clique</button>
+    <script>
+        let ul = document.getElementById('ul')
+        function adiciona() {
+            let texto = document.getElementById('inp').value
+            ul.innerHTML += '<li>'+texto+'</li>'
+        }
+        // coloquei id na ul e no input para pegar eles no js e ao clicar no botão ele chama a function adiciona que adiciona o na ul o que está no input
+    </script>
+</body>
+
+</html>

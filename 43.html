@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <p id="p">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Delectus tempora reiciendis nobis exercitationem magni sunt natus et, id reprehenderit harum architecto unde maxime doloremque similique suscipit expedita rerum quasi officiis.</p>
+    <button onclick="escondeAparece()" id="btn">Esconder</button>
+    <script>
+        function escondeAparece() {
+            let p = document.getElementById('p')
+            let btn = document.getElementById('btn')
+            if(btn.innerHTML == 'Esconder'){
+                p.style.display = 'none'
+                btn.innerHTML = 'Aparecer'
+            } else if (btn.innerHTML == 'Aparecer'){
+                p.style.display = 'block'
+                btn.innerHTML = 'Esconder'
+            }
+        }
+        // coloquei id no parágrafo e no botão para pegar eles no js e ao clicar no botão ele chama a function escondeAparece que faz o parágrafo sumir ou aparecer
+    </script>
+</body>
+
+</html>

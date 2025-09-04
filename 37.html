@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <h1 id="titulo">Titulo</h1>
+    <input type="text" id="inp" oninput="alteraTexto()">
+    <script>
+        function alteraTexto() {
+            document.getElementById('titulo').innerHTML = document.getElementById('inp').value
+        }
+        // coloquei id no h1 e no input para pegar eles no JS e ao digitar no input ele chama a function alteraTexto que altera o texto do h1 para o texto do input
+    </script>
+</body>
+
+</html>

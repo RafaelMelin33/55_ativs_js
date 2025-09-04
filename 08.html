@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <p id="p"></p>
+    <button onclick="hora()">clique</button>
+    <script>
+        function hora() {
+            let data = new Date()
+            document.getElementById('p').innerHTML = 'Dia: '+data.getDay()+' Mês: '+data.getMonth()+' / '+data.getHours()+':'+data.getMinutes()+':'+data.getSeconds()
+        }
+        // coloquei id no parágrafo para pegar ele no JS e ao clicar no botão ele altera o texto do parágrafo para o horário atual
+    </script>
+</body>
+
+</html>

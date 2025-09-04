@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <p id="p">Agora está sem problemas</p>
+    <button onclick="aparecer()">clique</button>
+    <script>
+        document.getElementById('p').style.display = 'none'
+        function aparecer() {
+            document.getElementById('p').style.display = 'block'
+        }
+        // coloquei id no parágrafo para pegar ele no JS e ao clicar no botão chamar a function aparecer que faz o parágrafo aparecer
+    </script>
+</body>
+
+</html>

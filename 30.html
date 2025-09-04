@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <button onclick="clica()" id="btn">clique</button>
+    <script>
+        function clica() {
+            document.getElementById('btn').innerHTML = 'clicado'
+            document.getElementById('btn').disabled = true
+        }
+        // coloquei id no botão para pegar ele no JS e aoclicar no botão chama a function clica que troca o texto do botão para clicado
+    </script>
+</body>
+
+</html>

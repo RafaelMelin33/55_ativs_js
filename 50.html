@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <p id="p"></p>
+    <button onclick="aleatorio()">Clique</button>
+    <script>
+        function aleatorio() {
+            let numero = Math.floor(Math.random() * 10)
+            document.getElementById('p').innerHTML = numero
+        }
+        // coloquei id no parágrafo para pegar ele no js e ao clicar no botão ele chama a function aleatorio que gera um número aleatório e mostra no parágrafo
+    </script>
+</body>
+
+</html>

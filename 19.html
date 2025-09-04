@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <div id="div"></div>
+    <button onclick="trocaFundo()">clique</button>
+    <script>
+        document.getElementById('div').style.height = '100px'
+        document.getElementById('div').style.width = '100px'
+        document.getElementById('div').style.borderRadius = '100%'
+        let cores = ['blue','red','yellow','green','gray']
+        function trocaFundo() {
+            let numero = Math.floor(Math.random() * 5)
+            document.getElementById('div').style.backgroundColor = cores[numero]
+        }
+        // coloquei id na div para pegar ela no JS e ao clicar no botão chamar a function trocaFrundo que gera um número aleatório entre 0 e 4 que busca em uma lista de cores a posição de acordo com o número gerado
+    </script>
+</body>
+
+</html>

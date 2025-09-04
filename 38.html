@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <input type="number" id="inp1">
+    <input type="number" id="inp2">
+    <button onclick="calc()">clique</button>
+    <p id="p"></p>
+    <script>
+        function calc() {
+            let num1 = Number(document.getElementById('inp1').value)
+            let num2 = Number(document.getElementById('inp2').value)
+            document.getElementById('p').innerHTML = num1 + num2
+        }
+        // coloquei id nos inputs e no parágrafo para pegar eles no JS e ao clicar no botão ele chama a function calc que soma o resultado do input 1 com o input 2
+    </script>
+</body>
+
+</html>

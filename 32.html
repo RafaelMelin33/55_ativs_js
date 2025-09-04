@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <ul id="ul"></ul>
+    <button onclick="add()">clique</button>
+    <script>
+        function add() {
+            let lista = 'oi'
+            document.getElementById('ul').innerHTML += '<li>' + lista + '</li>'
+        }
+        // coloquei id na ul para pegar ela no JS e ao clicar no botão ele chama a function add que adiciona um li na ul
+    </script>
+</body>
+
+</html>

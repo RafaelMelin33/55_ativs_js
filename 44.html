@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <h2 id="h2"></h2>
+    <button onclick="hora()">clique</button>
+    <script>
+        function hora() {
+            let data = new Date()
+            document.getElementById('h2').innerHTML = 'Horário: ' + data.getHours() + ':' + data.getMinutes() + ':' + data.getSeconds()
+        }
+        // coloquei id no h2 para pegar ele no JS e ao clicar no botão ele altera o texto do h2 para o horário atual
+    </script>
+</body>
+
+</html>

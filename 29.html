@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <img src="https://img.freepik.com/fotos-gratis/fotografia-vertical-de-foco-superficial-de-um-bonito-cachorro-de-golden-retriever-sentado-em-um-chao-de-grama_181624-27259.jpg?w=360" alt="" id="img1" onmouseout="img1()">
+    <img src="https://google.com/google.jpg" alt="" id="img2" onmouseout="img2()">
+    <script>
+        document.getElementById('img2').style.display = 'none'
+        function img1() {
+            document.getElementById('img1').style.display = 'none'
+            document.getElementById('img2').style.display = 'block'
+        }
+        function img2() {
+            document.getElementById('img1').style.display = 'block'
+            document.getElementById('img2').style.display = 'none'
+        }
+        // coloquei id nas imagens para pegar elas no JS e ao tirar o mouse de cima das imagens elas chamam a function img1 ou img2 que altera o display para block ou none
+    </script>
+</body>
+
+</html>

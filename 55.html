@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+    <style>
+        div{
+            width: 100px;
+            height: 100px;
+            margin: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="div"></div>
+    <button onclick="mudaBorda()">Clique</button>
+    <script>
+        function mudaBorda() {
+            document.getElementById('div').style.border = '10px solid blue'
+        }
+        // coloquei id na div para pegar ela no js e ao clicar no botão ele chama a function mudaBorda que altera a cor da borda da div
+    </script>
+</body>
+
+</html>

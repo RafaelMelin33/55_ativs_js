@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <div id="div"></div>
+    <button onclick="mudaTamanho()">clique</button>
+    <script>
+        document.getElementById('div').style.backgroundColor = 'red'
+        document.getElementById('div').style.width = '30px'
+        document.getElementById('div').style.height = '30px'
+        function mudaTamanho() {
+            document.getElementById('div').style.width = '300px'
+        }
+        // coloquei id na div para pegar ela no JS e ao clicar no botão chama a function mudaTamanho que altera a largura da div para 300px
+    </script>
+</body>
+
+</html>

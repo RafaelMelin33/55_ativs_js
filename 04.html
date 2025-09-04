@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <p id="p1">1</p>
+    <p id="p2">2</p>
+    <p id="p3">3</p>
+    <button onclick="lerP()">Clique</button>
+    <script>
+        function lerP() {
+            let p1 = document.getElementById('p1').innerHTML
+            let p2 = document.getElementById('p2').innerHTML
+            let p3 = document.getElementById('p3').innerHTML
+            alert('parágrafo 1: ' + p1 + ' / parágrafo 2: ' + p2 + ' / parágrafo 3: ' + p3)
+        }
+        // colocquei id nos 3 parágrafos para pegar eles no JS e mostrar seus valores no alert
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-Br" id="html">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <p id="p">Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus perferendis odio sapiente corporis omnis! Perferendis odio placeat, necessitatibus eveniet omnis iure inventore doloribus sequi, tempore odit cum, voluptates facilis excepturi.</p>
+    <button onclick="mudaTema()" id="btn">Escuro</button>
+    <script>
+        let btn = document.getElementById('btn')
+        function mudaTema() {
+            if(btn.innerHTML == 'Escuro'){
+                btn.innerHTML = 'Claro'
+                document.getElementById('p').style.color = 'white'
+                document.getElementsByTagName('html')[0].style.backgroundColor = 'grey'
+            } else if (btn.innerHTML == 'Claro'){
+                btn.innerHTML = 'Escuro'
+                document.getElementById('p').style.color = 'black'
+                document.getElementsByTagName('html')[0].style.backgroundColor = 'white'
+            }
+        }
+        // coloquei id no parágrafo para pegar ele no js e ao clicar no botão ele chama a function mudaTema que altera as cores do tema para claro ou escuro
+    </script>
+</body>
+
+</html>

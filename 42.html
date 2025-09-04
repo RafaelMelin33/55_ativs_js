@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <button onclick="trocaFundo()">Clique</button>
+    <script>
+        let cores = ['blue', 'red', 'yellow', 'green', 'gray']
+            function trocaFundo() {
+                let numero = Math.floor(Math.random() * 5)
+                document.getElementsByTagName('html')[0].style.backgroundColor = cores[numero]
+            }
+        // criei a função trocaFundo que é chamada ao clicar no botão que sorteia um númeor aleatório até 4 que vai ser a posição em uma lista de cores, assim alterando a cor do fundo
+    </script>
+</body>
+
+</html>

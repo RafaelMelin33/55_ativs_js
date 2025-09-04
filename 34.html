@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <p id="p">Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit consectetur, maiores est ad, corrupti perferendis animi voluptatum sequi quo unde molestias laboriosam expedita sapiente, dolore labore obcaecati natus asperiores nihil?</p>
+    <button onclick="alteraTexto()">clique</button>
+    <script>
+        function alteraTexto() {
+            document.getElementById('p').innerHTML = 'texto resetado'
+        }
+        // coloquei id no parágrafo para pegar ela no JS e ao clicar no botão ele chama a function alteraTexto que altera o texto do parágrafo
+    </script>
+</body>
+
+</html>

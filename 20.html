@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-Br" id="html">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <button onclick="fundoBranco()">branco</button>
+    <button onclick="fundoPreto()">preto</button>
+    <script>
+        function fundoBranco() {
+            document.getElementById('html').style.backgroundColor = 'white'
+        }
+        function fundoPreto() {
+            document.getElementById('html').style.backgroundColor = 'black'
+        }   
+        // coloquei id no html para pegar ele no JS e ao clicar no botão chamr a function fundoBranco ou fundoPreto que respectivamente alteram a cor do fundo para branco e preto
+    </script>
+</body>
+
+</html>

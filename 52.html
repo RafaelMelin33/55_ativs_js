@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <img src="https://wallpapers.com/images/hd/awesome-pictures-k287z98ruunquo28.jpg" id="img">
+    <button onclick="carrossel()">Clique</button>
+    <script>
+        let imgs = [
+            'https://wallpapers.com/images/hd/awesome-pictures-k287z98ruunquo28.jpg',
+            'https://img.freepik.com/fotos-gratis/closeup-tiro-de-uma-linda-borboleta-com-texturas-interessantes-em-uma-flor-de-petalas-de-laranja_181624-7640.jpg?semt=ais_incoming&w=740&q=80',
+            'https://wallpapers.com/images/featured/imagens-bonitas-854mkfvxrtv04sho.jpg',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP6dAmZvF5keJskLHMoTNuKK30HfA-iVV50Q&s'
+        ]
+        let nImg = 0
+        let img = document.getElementById('img')
+        function carrossel() {
+            if(nImg == 0){
+                img.src = imgs[nImg]
+                nImg = 1
+            } else if (nImg == 1){
+                img.src = imgs[nImg]
+                nImg = 2
+            } else if (nImg == 2) {
+                img.src = imgs[nImg]
+                nImg = 3
+            } else if (nImg == 3) {
+                img.src = imgs[nImg]
+                nImg = 0
+            }
+        }
+        // coloquei id na imagem para pegar ela no js e ao clicar no botão ele chama a function carrossel que troca para a próxima imagem em uma lista de imagens
+    </script>
+</body>
+
+</html>

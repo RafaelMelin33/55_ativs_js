@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <ul id="ul">
+        <li>oi</li>
+        <li>oi</li>
+        <li>oi</li>
+        <li>oi</li>
+        <li id="li">oi</li>
+    </ul>
+    <button onclick="remove()" id="btn">clique</button>
+    <script>
+        function remove() {
+            document.getElementById('li').style.display = 'none'
+            document.getElementById('btn').style.display = 'none'
+        }
+        // coloquei id na ul para pegar ela no JS e ao clicar no botão ele chama a function remove que remove o ultimo item da lista
+    </script>
+</body>
+
+</html>

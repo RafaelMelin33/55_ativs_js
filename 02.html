@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <input type="text" id="inp">
+    <button onclick="textoDigitado()">Clique</button>
+    <p id="p"></p>
+    <script>
+        function textoDigitado() {
+            document.getElementById('p').innerHTML = document.getElementById('inp').value
+        }
+        // coloquei id no input e parágrafo para pegar eles no JS e fazer o valor do input ir para o paragráfo ao clicar no botão que chama a função textoDigitado
+    </script>
+</body>
+
+</html>

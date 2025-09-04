@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <p id="p">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem fuga eum tempora accusantium blanditiis tempore quasi, reprehenderit quam velit eos suscipit repellat adipisci praesentium saepe tenetur aut dignissimos quae consequuntur.</p>
+    <button onclick="quantidade()">clique</button>
+    <script>
+        function quantidade() {
+            alert('O parágrafo tem: ' + document.getElementById('p').innerText.length + ' caractéres')
+        }
+        // Coloquei id no parágrafo para pegar ele no JS e ao clicar no botão ele chama a function quantidade que mostra quantos caratéres tem no parágrafo
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <ul>
+        <li id="item">texto 1</li>
+        <li>texto 2</li>
+        <li>texto 3</li>
+    </ul>
+    <button onclick="alteraTexto()">clique</button>
+    <script>
+        function alteraTexto() {
+            document.getElementById('item').innerHTML = 'Troquei o texto'
+        }
+        // coloquei id no primeiro li da ul para pegar ele no JS e ao clicar no botão ele chama a function alteraTexto que altera o texto do li
+    </script>
+</body>
+
+</html>

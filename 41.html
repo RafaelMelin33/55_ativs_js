@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+    <style>
+        div {
+            width: 100px;
+            height: 100px;
+            border-radius: 100%;
+            background-color: grey;
+            margin: 10px auto;
+        }
+
+        #div1 {
+            width: 120px;
+            height: 120px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="div1"></div>
+    <div id="div2"></div>
+    <div id="div3"></div>
+    <button onclick="vermelho()">Vermelho</button>
+    <button onclick="amarelo()">Amarelo</button>
+    <button onclick="verde()">Verde</button>
+    <button onclick="auto()">Auto</button>
+    <script>
+        let div1 = document.getElementById('div1')
+        let div2 = document.getElementById('div2')
+        let div3 = document.getElementById('div3')
+        function vermelho() {
+            div1.style.backgroundColor = 'red'
+            div2.style.backgroundColor = 'grey'
+            div3.style.backgroundColor = 'grey'
+        }
+        function amarelo() {
+            div1.style.backgroundColor = 'grey'
+            div2.style.backgroundColor = 'yellow'
+            div3.style.backgroundColor = 'grey'
+        }
+        function verde() {
+            div1.style.backgroundColor = 'grey'
+            div2.style.backgroundColor = 'grey'
+            div3.style.backgroundColor = 'green'
+        }
+        function auto() {
+            setTimeout(() => {
+                vermelho()
+            }, 2000);
+            setTimeout(() => {
+                verde()
+            }, 4000);
+            setTimeout(() => {
+                amarelo()
+            }, 5500);
+            setTimeout(() => {
+                vermelho()
+            }, 7500);
+        }
+        // coloquei id nas divs para pegar elas no js e ao clicar no botão ele chama a function vermelho, amarelo e verde que altera as cores das divs
+    </script>
+</body>
+
+</html>

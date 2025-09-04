@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+</head>
+
+<body>
+    <div onmouseout="trocaCor()" id="div"></div>
+    <script>
+        document.getElementById('div').style.height = '100px'
+        document.getElementById('div').style.width = '100px'
+        document.getElementById('div').style.backgroundColor = 'blue'
+        function trocaCor() {
+            document.getElementById('div').style.backgroundColor = 'black'
+        }
+        // coloquei id na div para pegar ela no JS e ao tirar o mouse de cima da div ela chama a function trocaCor e altera a cor da div
+    </script>
+</body>
+
+</html>
